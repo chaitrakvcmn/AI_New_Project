@@ -13,16 +13,16 @@ public class testlistener implements ITestListener {
 
     public void onTestStart(ITestResult result) {
         test = extent.createTest(result.getName());
-        log.info("Test Started: " + result.getName());
+        test.info("Test Started: " + result.getName());
 
     }
 
     public void onTestSuccess(ITestResult result) {
-        log.info("Test Passed: " + result.getName());
+        test.info("Test Passed: " + result.getName());
     }
 
     public void onTestFailure(ITestResult result) {
-        log.error("Test Failed: " + result.getName());
+        test.info("Test Failed: " + result.getName());
     }
 
     public void onFinish(ITestContext context) {

@@ -1,0 +1,90 @@
+2026-04-29 01:51:09 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:51:09 INFO  base.BaseTest - Filling form
+2026-04-29 01:51:09 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:51:09 INFO  pages.HomePage - Entering Name: Chaitra
+2026-04-29 01:51:10 INFO  pages.HomePage - Entering Email: chai1@gmail.com
+2026-04-29 01:51:10 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:51:10 INFO  base.BaseTest - Selecting options
+2026-04-29 01:51:10 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:51:10 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:51:10 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:51:10 INFO  base.BaseTest - Submitting form
+2026-04-29 01:51:10 INFO  pages.HomePage - Submitting form
+2026-04-29 01:51:10 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:51:11 INFO  base.BaseTest - Verifying title
+2026-04-29 01:51:11 INFO  base.BaseTest - Test Passed
+2026-04-29 01:51:16 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:51:16 INFO  base.BaseTest - Filling form
+2026-04-29 01:51:16 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:51:16 INFO  pages.HomePage - Entering Name: Ravi
+2026-04-29 01:51:17 INFO  pages.HomePage - Entering Email: ravi@gmail.com
+2026-04-29 01:51:17 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:51:17 INFO  base.BaseTest - Selecting options
+2026-04-29 01:51:17 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:51:17 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:51:17 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:51:17 INFO  base.BaseTest - Submitting form
+2026-04-29 01:51:17 INFO  pages.HomePage - Submitting form
+2026-04-29 01:51:17 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:51:18 INFO  base.BaseTest - Verifying title
+2026-04-29 01:51:18 INFO  base.BaseTest - Test Passed
+2026-04-29 01:51:24 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:51:24 INFO  base.BaseTest - Filling form
+2026-04-29 01:51:24 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:51:24 INFO  pages.HomePage - Entering Name: Priya
+2026-04-29 01:51:24 INFO  pages.HomePage - Entering Email: priya@gmail.com
+2026-04-29 01:51:25 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:51:25 INFO  base.BaseTest - Selecting options
+2026-04-29 01:51:25 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:51:25 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:51:25 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:51:25 INFO  base.BaseTest - Submitting form
+2026-04-29 01:51:25 INFO  pages.HomePage - Submitting form
+2026-04-29 01:51:25 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:51:25 INFO  base.BaseTest - Verifying title
+2026-04-29 01:51:25 INFO  base.BaseTest - Test Passed
+2026-04-29 01:53:50 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:53:50 INFO  base.BaseTest - Filling form
+2026-04-29 01:53:50 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:53:50 INFO  pages.HomePage - Entering Name: Naveen
+2026-04-29 01:53:50 INFO  pages.HomePage - Entering Email: chai1@gmail.com
+2026-04-29 01:53:50 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:53:50 INFO  base.BaseTest - Selecting options
+2026-04-29 01:53:50 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:53:50 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:53:50 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:53:51 INFO  base.BaseTest - Submitting form
+2026-04-29 01:53:51 INFO  pages.HomePage - Submitting form
+2026-04-29 01:53:51 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:53:51 INFO  base.BaseTest - Verifying title
+2026-04-29 01:53:51 INFO  base.BaseTest - Test Passed
+2026-04-29 01:53:57 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:53:57 INFO  base.BaseTest - Filling form
+2026-04-29 01:53:57 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:53:57 INFO  pages.HomePage - Entering Name: Ravi
+2026-04-29 01:53:58 INFO  pages.HomePage - Entering Email: ravi@gmail.com
+2026-04-29 01:53:58 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:53:58 INFO  base.BaseTest - Selecting options
+2026-04-29 01:53:58 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:53:58 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:53:58 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:53:59 INFO  base.BaseTest - Submitting form
+2026-04-29 01:53:59 INFO  pages.HomePage - Submitting form
+2026-04-29 01:53:59 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:53:59 INFO  base.BaseTest - Verifying title
+2026-04-29 01:53:59 INFO  base.BaseTest - Test Passed
+2026-04-29 01:54:05 INFO  pages.HomePage - HomePage initialized
+2026-04-29 01:54:05 INFO  base.BaseTest - Filling form
+2026-04-29 01:54:05 INFO  pages.HomePage - Filling complete form
+2026-04-29 01:54:05 INFO  pages.HomePage - Entering Name: Ram
+2026-04-29 01:54:05 INFO  pages.HomePage - Entering Email: priya@gmail.com
+2026-04-29 01:54:05 INFO  pages.HomePage - Entering Phone Number
+2026-04-29 01:54:05 INFO  base.BaseTest - Selecting options
+2026-04-29 01:54:05 INFO  pages.HomePage - Selecting form options
+2026-04-29 01:54:05 INFO  pages.HomePage - Selecting Gender: male
+2026-04-29 01:54:05 INFO  pages.HomePage - Selecting Sunday checkbox
+2026-04-29 01:54:06 INFO  base.BaseTest - Submitting form
+2026-04-29 01:54:06 INFO  pages.HomePage - Submitting form
+2026-04-29 01:54:06 INFO  pages.HomePage - Clicking Submit button
+2026-04-29 01:54:06 INFO  base.BaseTest - Verifying title
+2026-04-29 01:54:06 INFO  base.BaseTest - Test Passed
